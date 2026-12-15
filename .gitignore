@@ -1,0 +1,13 @@
+build/
+dist/
+nbproject/private/
+*.o
+*.elf
+*.map
+*.sdb
+*.lst
+*.hxl
+*.cmf
+*.mum
+*.rlf
+*.sym
